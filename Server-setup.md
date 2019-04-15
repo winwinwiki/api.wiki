@@ -1,5 +1,6 @@
 Set these environment variables in EC2 server:
-1. `sudo nano /etc/environment`
+
+`sudo nano /etc/environment`
   * `export JAVA_HOME=/usr/local/jdk-10`
   * `export M2_HOME=/usr/local/apache-maven/apache-maven-3.5.4`
   * `export M2=$M2_HOME/bin`
