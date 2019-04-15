@@ -14,5 +14,5 @@ Set these environment variables in EC2 server:
   * `export AWS_REGION=<enter region>`
   * `export AWS_COGNITO_ENDPOINT=<enter endpoint>`
   * `export AWS_COGNITO_IDENTITY_POOL_ID=<enter identity pool id>`
-  * `export AWS_ACCESS_KEY=<enter access key>`
-  * `export AWS_SECRET_KEY=<enter secret key>`
+  * `export AWS_ACCESS_KEY_ID=<enter access key>`
+  * `export AWS_SECRET_ACCESS_KEY=<enter secret key>`
